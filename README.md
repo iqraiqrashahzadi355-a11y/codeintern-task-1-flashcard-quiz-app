@@ -1,18 +1,26 @@
 # CodeIntern - Task 1 🚀
-## Flashcard Quiz App
+## Flashcard Quiz App (React)
 
-This project is developed as part of the CodeIntern Internship Program.
+This project is developed using React as part of the CodeIntern Internship Program.
 
 ### 📌 Features
-- Show questions and answers using flashcards
+- Interactive flashcards with question and answer toggle
 - Next and Previous navigation
-- Add custom flashcards
-- Simple and clean UI
+- Add, edit, and delete flashcards
+- Clean and responsive UI
 
-### 🛠 Technologies Used
-- HTML
+### ⚛️ Tech Stack
+- React.js
+- JavaScript (ES6+)
 - CSS
-- JavaScript
+- Git & GitHub
+
+### ▶️ How to Run the Project
+1. Clone the repository
+2. Install dependencies:
+   npm install
+3. Start the project:
+   npm start
 
 ### 👩‍💻 Developed By
 Iqra Shahzadi
